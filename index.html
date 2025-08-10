@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NEW WORLD BAR — Version autonome</title>
+  <style>
+    :root{
+      --bg:#34268e;
+      --text:#000206;
+      --muted:#04215b;
+      --accent1:#04044a;
+      --accent2:#310e85;
+      --card:#9db4c4;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+    header{
+      background:linear-gradient(135deg,var(--accent1),var(--accent2));
+      color:white;
+      text-align:center;
+      padding:5rem 1rem;
+    }
+    header h1{margin:0;font-size:2.25rem;line-height:1.05}
+    header p{margin-top:0.75rem;opacity:0.95}
+    .cta{
+      display:inline-block;margin-top:1.25rem;padding:0.8rem 1.4rem;border-radius:999px;background:white;color:var(--accent1);font-weight:600;text-decoration:none;box-shadow:0 8px 20px rgba(99,102,241,0.12);
+      transition:transform .18s ease, box-shadow .18s ease;
+    }
+    .cta:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(99,102,241,0.14)}
+
+    main{max-width:1100px;margin: -2.5rem auto 3rem;padding:1rem}
+    .card{background:var(--card);padding:1.25rem;border-radius:14px;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .about{padding:2rem;margin-bottom:1.25rem;text-align:center}
+    .about h2{font-size:1.6rem;margin-bottom:.5rem}
+    .about p{color:var(--muted);line-height:1.6}
+
+    .services{display:grid;gap:1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));padding:1rem 0 2rem}
+    .service{padding:1.2rem;border-radius:12px;transition:box-shadow .18s ease,transform .18s ease}
+    .service:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(15,23,42,0.08)}
+
+    .service h3{margin:0 0 .5rem;font-size:1.1rem}
+    .service p{margin:0;color:var(--muted);font-size:0.95rem}
+
+    .contact{max-width:700px;margin:0 auto;text-align:center;padding:1.5rem}
+    .contact .btn-mail{display:inline-block;background:linear-gradient(90deg,var(--accent1),var(--accent2));color:white;padding:.75rem 1.4rem;border-radius:999px;text-decoration:none;font-weight:600;box-shadow:0 10px 30px rgba(139,92,246,0.18);transition:opacity .15s ease}
+    .contact .btn-mail:hover{opacity:0.92}
+
+    footer{padding:1rem;text-align:center;color:var(--muted);font-size:0.9rem}
+
+    /* Anim */
+    @keyframes fadeInUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    header h1, header p, .cta, .about, .service, .contact{animation:fadeInUp .7s ease both}
+    .service{animation-delay:.06s}
+    @media(min-width:768px){
+      header{padding:6.5rem 1rem}
+      header h1{font-size:3rem}
+      .about{padding:3rem}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bienvenue sur NEW WORLD BAR</h1>
+    <p>Boissonaiche,Anbiance chaleureuse.</p>
+    <a class="cta" href="#contact">Me contacter</a>
+  </header>
+
+  <main>
+    <section class="about card">
+      <h2>À propos</h2>
+      <p>Situéen plein coin dela ville de Sokodé Le Bar NEW WORLD vous acceuil chaque jour de 8h-23h59min pour votre detente avec des boissons de tous marques originaux,des biers artisanal et des planches gourmandes.NOtre equipe passionneé met tout  en oeuvre pour creé une anbiance conviviale et festive .</p>
+    </section>
+
+    <section class="services">
+      <div class="card service">
+        <h3>Sites vitrines</h3>
+        <p>vente de boissons bb et snb une selection de brasseries locales.</p>
+      </div>
+      <div class="card service">
+        <h3>Boutiques en ligne</h3>
+        <p>Mise en place d’un e-commerce moderne et sécurisé.</p>
+      </div>
+      <div class="card service">
+        <h3>Applications web</h3>
+        <p>Des outils sur mesure pour automatiser et améliorer ton service.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="contact card">
+      <h2>Contact</h2>
+      <p>Prêt à démarrer ? Écris-moi et je te réponds rapidement.</p>
+      <a class="btn-mail" href="mailto:contact@monsite.com">Envoyer un email</a>
+    </section>
+  </main>
+
+  <footer>© 2025 — Tous droits réservés</footer>
+</body>
+</html>
